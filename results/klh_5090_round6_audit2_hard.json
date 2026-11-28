@@ -1,0 +1,140 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "config": {
+    "n_states": 8,
+    "n_inputs": 4,
+    "table_rows": 32,
+    "ns_q": 16,
+    "ns_a": 8,
+    "ns_y": 2,
+    "d_attn": 256,
+    "n_heads": 8,
+    "m_klh": 10,
+    "lr": 0.0015,
+    "warmup": 150,
+    "curriculum": [
+      [
+        1,
+        500,
+        128
+      ],
+      [
+        2,
+        700,
+        128
+      ],
+      [
+        4,
+        900,
+        128
+      ],
+      [
+        8,
+        1500,
+        128
+      ]
+    ],
+    "test_Hs": [
+      8,
+      16,
+      32,
+      64
+    ]
+  },
+  "audit_2b_hard_table_q8_s4_8x_ood": {
+    "DualStream_Baseline_TF": {
+      "params": 1136146,
+      "train_s": 43.7,
+      "vram_mb": 306.3,
+      "audit": {
+        "no_pos_emb": true,
+        "causal_leak_err": 0.0,
+        "freeze_bit_exact_err": 0.0,
+        "swap_zero_reset_err": 0.0
+      },
+      "h8_ep": 19.53,
+      "h8_tr": 0.0,
+      "h8_r500": 19.53,
+      "h8_frz0_ep": 19.53,
+      "h8_frz0_tr": 0.0,
+      "aged100_ep": 20.58,
+      "aged100_front_suf": 0.41,
+      "drift500": "0.00e+00",
+      "len_ep": {
+        "8": 19.53,
+        "16": 17.19,
+        "32": 17.58,
+        "64": 20.31
+      },
+      "len_tr": {
+        "8": 0.0,
+        "16": 0.0,
+        "32": 0.0,
+        "64": 0.0
+      }
+    },
+    "Hybrid_KLH_Full": {
+      "params": 1062418,
+      "train_s": 87.0,
+      "vram_mb": 403.1,
+      "audit": {
+        "no_pos_emb": true,
+        "causal_leak_err": 0.0,
+        "freeze_bit_exact_err": 0.0,
+        "swap_zero_reset_err": 0.0
+      },
+      "h8_ep": 100.0,
+      "h8_tr": 100.0,
+      "h8_r500": 100.0,
+      "h8_frz0_ep": 100.0,
+      "h8_frz0_tr": 100.0,
+      "aged100_ep": 100.0,
+      "aged100_front_suf": 100.0,
+      "drift500": "0.00e+00",
+      "len_ep": {
+        "8": 100.0,
+        "16": 100.0,
+        "32": 100.0,
+        "64": 100.0
+      },
+      "len_tr": {
+        "8": 100.0,
+        "16": 100.0,
+        "32": 100.0,
+        "64": 100.0
+      }
+    },
+    "Hybrid_KLH_NoMcW": {
+      "params": 1062418,
+      "train_s": 76.7,
+      "vram_mb": 389.8,
+      "audit": {
+        "no_pos_emb": true,
+        "causal_leak_err": 0.0,
+        "freeze_bit_exact_err": 0.0,
+        "swap_zero_reset_err": 0.0
+      },
+      "h8_ep": 100.0,
+      "h8_tr": 100.0,
+      "h8_r500": 100.0,
+      "h8_frz0_ep": 100.0,
+      "h8_frz0_tr": 100.0,
+      "aged100_ep": 100.0,
+      "aged100_front_suf": 100.0,
+      "drift500": "0.00e+00",
+      "len_ep": {
+        "8": 100.0,
+        "16": 100.0,
+        "32": 100.0,
+        "64": 100.0
+      },
+      "len_tr": {
+        "8": 100.0,
+        "16": 100.0,
+        "32": 100.0,
+        "64": 100.0
+      }
+    }
+  },
+  "total_wall_s": 211.3
+}

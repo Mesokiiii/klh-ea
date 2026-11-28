@@ -1,0 +1,188 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "audit_1_dualstream_control_8x_ood": {
+    "DualStream_Baseline_TF": {
+      "params": 285962,
+      "train_s": 93.3,
+      "vram_mb": 171.8,
+      "audit": {
+        "no_pos_emb": true,
+        "causal_leak_err": 0.0,
+        "freeze_bit_exact_err": 0.0,
+        "swap_zero_reset_err": 0.0
+      },
+      "h8_ep": 39.06,
+      "h8_tr": 6.25,
+      "h8_r500": 39.06,
+      "h8_frz0_ep": 39.06,
+      "h8_frz0_tr": 6.25,
+      "aged100_ep": 37.45,
+      "aged100_front_suf": 3.83,
+      "drift500": "0.00e+00",
+      "len_ep": {
+        "8": 39.06,
+        "16": 37.89,
+        "32": 35.16,
+        "64": 39.84
+      },
+      "len_tr": {
+        "8": 6.25,
+        "16": 2.73,
+        "32": 2.34,
+        "64": 3.52
+      }
+    },
+    "Hybrid_KLH_Full": {
+      "params": 303530,
+      "train_s": 133.4,
+      "vram_mb": 239.3,
+      "audit": {
+        "no_pos_emb": true,
+        "causal_leak_err": 0.0,
+        "freeze_bit_exact_err": 0.0,
+        "swap_zero_reset_err": 0.0
+      },
+      "h8_ep": 100.0,
+      "h8_tr": 100.0,
+      "h8_r500": 100.0,
+      "h8_frz0_ep": 100.0,
+      "h8_frz0_tr": 100.0,
+      "aged100_ep": 100.0,
+      "aged100_front_suf": 100.0,
+      "drift500": "0.00e+00",
+      "len_ep": {
+        "8": 100.0,
+        "16": 100.0,
+        "32": 100.0,
+        "64": 100.0
+      },
+      "len_tr": {
+        "8": 100.0,
+        "16": 100.0,
+        "32": 100.0,
+        "64": 100.0
+      }
+    },
+    "Hybrid_KLH_NoMcW": {
+      "params": 303530,
+      "train_s": 126.0,
+      "vram_mb": 231.5,
+      "audit": {
+        "no_pos_emb": true,
+        "causal_leak_err": 0.0,
+        "freeze_bit_exact_err": 0.0,
+        "swap_zero_reset_err": 0.0
+      },
+      "h8_ep": 100.0,
+      "h8_tr": 100.0,
+      "h8_r500": 100.0,
+      "h8_frz0_ep": 100.0,
+      "h8_frz0_tr": 100.0,
+      "aged100_ep": 100.0,
+      "aged100_front_suf": 100.0,
+      "drift500": "0.00e+00",
+      "len_ep": {
+        "8": 100.0,
+        "16": 100.0,
+        "32": 100.0,
+        "64": 100.0
+      },
+      "len_tr": {
+        "8": 100.0,
+        "16": 100.0,
+        "32": 100.0,
+        "64": 100.0
+      }
+    }
+  },
+  "audit_2_hard_table_q8_s4": {
+    "DualStream_Baseline_TF": {
+      "params": 289554,
+      "train_s": 276.1,
+      "vram_mb": 182.3,
+      "audit": {
+        "no_pos_emb": true,
+        "causal_leak_err": 0.0,
+        "freeze_bit_exact_err": 0.0,
+        "swap_zero_reset_err": 0.0
+      },
+      "h8_ep": 53.52,
+      "h8_tr": 42.58,
+      "h8_r500": 53.52,
+      "h8_frz0_ep": 53.52,
+      "h8_frz0_tr": 42.58,
+      "aged100_ep": 49.38,
+      "aged100_front_suf": 37.04,
+      "drift500": "0.00e+00",
+      "len_ep": {
+        "8": 53.52,
+        "16": 21.88,
+        "32": 19.92
+      },
+      "len_tr": {
+        "8": 42.58,
+        "16": 0.0,
+        "32": 0.0
+      }
+    },
+    "Hybrid_KLH_Full": {
+      "params": 407442,
+      "train_s": 326.1,
+      "vram_mb": 321.9,
+      "audit": {
+        "no_pos_emb": true,
+        "causal_leak_err": 0.0,
+        "freeze_bit_exact_err": 0.0,
+        "swap_zero_reset_err": 0.0
+      },
+      "h8_ep": 8.2,
+      "h8_tr": 0.0,
+      "h8_r500": 8.2,
+      "h8_frz0_ep": 8.2,
+      "h8_frz0_tr": 0.0,
+      "aged100_ep": 10.7,
+      "aged100_front_suf": 0.0,
+      "drift500": "0.00e+00",
+      "len_ep": {
+        "8": 8.2,
+        "16": 7.03,
+        "32": 7.03
+      },
+      "len_tr": {
+        "8": 0.0,
+        "16": 0.0,
+        "32": 0.0
+      }
+    },
+    "Hybrid_KLH_NoMcW": {
+      "params": 407442,
+      "train_s": 319.7,
+      "vram_mb": 307.2,
+      "audit": {
+        "no_pos_emb": true,
+        "causal_leak_err": 0.0,
+        "freeze_bit_exact_err": 0.0,
+        "swap_zero_reset_err": 0.0
+      },
+      "h8_ep": 6.25,
+      "h8_tr": 0.0,
+      "h8_r500": 6.25,
+      "h8_frz0_ep": 6.25,
+      "h8_frz0_tr": 0.0,
+      "aged100_ep": 7.82,
+      "aged100_front_suf": 0.0,
+      "drift500": "0.00e+00",
+      "len_ep": {
+        "8": 6.25,
+        "16": 5.86,
+        "32": 6.25
+      },
+      "len_tr": {
+        "8": 0.0,
+        "16": 0.0,
+        "32": 0.0
+      }
+    }
+  },
+  "total_wall_s": 1280.8
+}

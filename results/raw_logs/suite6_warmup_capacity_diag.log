@@ -1,0 +1,28 @@
+10 batches sample_ic_batch(Q=8,S=4,H=1): 0.726s
+
+ORIG_m10_d128_lr2.5e-3 (params=407442, lr=0.0025, kw={'H': 2, 'm': 10, 'L': 2, 'd_attn': 128, 'n_attn_heads': 4, 'mcweeny_damp': 1.0, 'ns_q': 16, 'ns_a': 8, 'ns_y': 2})
+  H=1 step  200: loss=3.3303 gn=0.569 | evH1=  5.9% evH2=  0.0%
+  H=1 step  500: loss=3.3586 gn=1.315 | evH1=  6.6% evH2=  0.4%
+  H=1 step  700: loss=3.3290 gn=0.992 | evH1=  4.7% evH2=  0.0%
+  H=2 step  200: loss=3.2698 gn=0.647 | evH1=  8.2% evH2=  0.8%
+  H=2 step  500: loss=3.2524 gn=0.520 | evH1=  7.4% evH2=  0.0%
+
+WARM_m8_d256_lr1.5e-3 (params=889010, lr=0.0015, kw={'H': 2, 'm': 8, 'L': 2, 'd_attn': 256, 'n_attn_heads': 8, 'mcweeny_damp': 1.0, 'ns_q': 16, 'ns_a': 8, 'ns_y': 2})
+  H=1 step  200: loss=0.4665 gn=0.478 | evH1= 99.6% evH2= 17.2%
+  H=1 step  500: loss=0.0606 gn=0.404 | evH1=100.0% evH2= 12.9%
+  H=1 step  700: loss=0.0327 gn=0.187 | evH1= 99.6% evH2= 10.2%
+  H=1 step 1000: loss=0.0159 gn=0.008 | evH1=100.0% evH2=  9.8%
+  H=2 step  200: loss=0.2341 gn=0.372 | evH1=100.0% evH2= 86.3%
+  H=2 step  500: loss=0.1028 gn=0.139 | evH1=100.0% evH2= 93.4%
+  H=2 step  700: loss=0.0637 gn=0.104 | evH1=100.0% evH2= 93.4%
+  H=2 step 1000: loss=0.0604 gn=0.051 | evH1=100.0% evH2= 93.4%
+
+WARM_m10_d256_lr1.5e-3 (params=1062418, lr=0.0015, kw={'H': 2, 'm': 10, 'L': 2, 'd_attn': 256, 'n_attn_heads': 8, 'mcweeny_damp': 1.0, 'ns_q': 16, 'ns_a': 8, 'ns_y': 2})
+  H=1 step  200: loss=0.1746 gn=0.094 | evH1=100.0% evH2= 19.5%
+  H=1 step  500: loss=0.0248 gn=0.014 | evH1=100.0% evH2= 20.3%
+  H=1 step  700: loss=0.0143 gn=0.008 | evH1=100.0% evH2= 19.9%
+  H=1 step 1000: loss=0.0086 gn=0.005 | evH1=100.0% evH2= 20.3%
+  H=2 step  200: loss=0.0469 gn=3.504 | evH1=100.0% evH2= 99.6%
+  H=2 step  500: loss=0.0073 gn=0.006 | evH1=100.0% evH2=100.0%
+  H=2 step  700: loss=0.0060 gn=0.004 | evH1=100.0% evH2=100.0%
+  H=2 step 1000: loss=0.0056 gn=0.014 | evH1=100.0% evH2=100.0%

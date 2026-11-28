@@ -1,0 +1,10 @@
+GPU: NVIDIA GeForce RTX 5090 | PyTorch: 2.14.1+cu132 | CUDA: 13.2
+
+Suite 6A: 8-row dual-stream control (|Q|=4, |Sig|=2, Table=8 rows, NS=8/4/2, Train H<=8 -> H=64)
+  [DualStream_Baseline_TF ]  93.3s  172MB | R500= 39.1% Frz0=  6.2% Aged+100= 37.5%(fr=  3.8%) | Len[8, 16, 32, 64] ep=[ 39.1/ 37.9/ 35.2/ 39.8]% tr=[  6.2/  2.7/  2.3/  3.5]% | dr=0.0e+00 | leak=0e+00
+  [Hybrid_KLH_Full        ] 133.4s  239MB | R500=100.0% Frz0=100.0% Aged+100=100.0%(fr=100.0%) | Len[8, 16, 32, 64] ep=[100.0/100.0/100.0/100.0]% tr=[100.0/100.0/100.0/100.0]% | dr=0.0e+00 | leak=0e+00
+  [Hybrid_KLH_NoMcW       ] 126.0s  232MB | R500=100.0% Frz0=100.0% Aged+100=100.0%(fr=100.0%) | Len[8, 16, 32, 64] ep=[100.0/100.0/100.0/100.0]% tr=[100.0/100.0/100.0/100.0]% | dr=0.0e+00 | leak=0e+00
+
+Suite 6A (no-warmup diagnostic): 32-row table (|Q|=8, |Sig|=4, Table=32 rows, NS=16/8/2, d=128, lr=2.5e-3, w=0)
+  [DualStream_Baseline_TF ] 276.1s  182MB | R500= 53.5% Frz0= 42.6% Aged+100= 49.4%(fr= 37.0%) | Len[8, 16, 32] ep=[ 53.5/ 21.9/ 19.9]% tr=[ 42.6/  0.0/  0.0]% | dr=0.0e+00 | leak=0e+00
+  [Hybrid_KLH_Full        ] 326.1s  322MB | R500=  8.2% Frz0=  0.0% Aged+100= 10.7%(fr=  0.0%) | Len[8, 16, 32] ep=[  8.2/  7.0/  7.0]% tr=[  0.0/  0.0/  0.0]% | dr=0.0e+00 | leak=0e+00

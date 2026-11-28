@@ -1,0 +1,25 @@
+GPU: NVIDIA GeForce RTX 5090 | PyTorch: 2.14.1+cu132 | CUDA: 13.2
+Suite 6B: 32-row dual-stream control (|Q|=8, |Sig|=4, Table=32 rows, NS=16/8/2, d=256, Train H<=8 -> H=64)
+
+Training DualStream_Baseline_TF (params=1136146, lr=0.0015, warmup=150)
+    stage H<=1 done (step 500/3600, 4.0s) | loss=0.0476 | evH8 ep= 14.8% tr=  0.0%
+    stage H<=2 done (step 1200/3600, 9.4s) | loss=0.0094 | evH8 ep= 16.8% tr=  0.0%
+    stage H<=4 done (step 2100/3600, 19.6s) | loss=1.7751 | evH8 ep= 23.4% tr=  0.0%
+    stage H<=8 done (step 3600/3600, 43.7s) | loss=2.4478 | evH8 ep= 19.5% tr=  0.0%
+  [DualStream_Baseline_TF ]  43.7s  306MB | R500= 19.5% Frz0=  0.0% Aged+100= 20.6%(fr=  0.4%) | Len[8, 16, 32, 64] ep=[ 19.5/ 17.2/ 17.6/ 20.3]% tr=[  0.0/  0.0/  0.0/  0.0]% | dr=0.0e+00 | leak=0e+00
+
+Training Hybrid_KLH_Full (params=1062418, lr=0.0015, warmup=150)
+    stage H<=1 done (step 500/3600, 6.6s) | loss=0.0242 | evH8 ep= 15.2% tr=  0.0%
+    stage H<=2 done (step 1200/3600, 17.2s) | loss=0.0139 | evH8 ep= 99.6% tr= 99.6%
+    stage H<=4 done (step 2100/3600, 35.7s) | loss=0.0033 | evH8 ep= 99.2% tr= 99.2%
+    stage H<=8 done (step 3600/3600, 87.0s) | loss=0.0015 | evH8 ep=100.0% tr=100.0%
+  [Hybrid_KLH_Full        ]  87.0s  403MB | R500=100.0% Frz0=100.0% Aged+100=100.0%(fr=100.0%) | Len[8, 16, 32, 64] ep=[100.0/100.0/100.0/100.0]% tr=[100.0/100.0/100.0/100.0]% | dr=0.0e+00 | leak=0e+00
+
+Training Hybrid_KLH_NoMcW (params=1062418, lr=0.0015, warmup=150)
+    stage H<=1 done (step 500/3600, 5.6s) | loss=0.0219 | evH8 ep= 18.4% tr=  0.0%
+    stage H<=2 done (step 1200/3600, 15.1s) | loss=0.0040 | evH8 ep=100.0% tr=100.0%
+    stage H<=4 done (step 2100/3600, 31.9s) | loss=0.0017 | evH8 ep=100.0% tr=100.0%
+    stage H<=8 done (step 3600/3600, 76.7s) | loss=0.0013 | evH8 ep=100.0% tr=100.0%
+  [Hybrid_KLH_NoMcW       ]  76.7s  390MB | R500=100.0% Frz0=100.0% Aged+100=100.0%(fr=100.0%) | Len[8, 16, 32, 64] ep=[100.0/100.0/100.0/100.0]% tr=[100.0/100.0/100.0/100.0]% | dr=0.0e+00 | leak=0e+00
+
+Completed in 211.3s -> saved klh_5090_round6_audit2_hard.json

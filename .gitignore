@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# LaTeX intermediates (keep results/raw_logs/*.log)
+figures/out/*.aux
+figures/out/*.log
+figures/out/*.fls
+figures/out/*.fdb_latexmk
+figures/out/*.synctex.gz
+figures/*.log
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

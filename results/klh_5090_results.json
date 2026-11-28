@@ -1,0 +1,169 @@
+{
+  "bench4_twohop_ood": {
+    "baseline": {
+      "at": 17.1,
+      "id": 7.0,
+      "ood": 0.0
+    },
+    "klh_peak_ood": 0.4,
+    "klh_final": {
+      "ep": 400,
+      "at": 48.4,
+      "id": 2.0,
+      "br2": 1.4,
+      "br3": 0.0,
+      "ood": 0.4,
+      "ood50": 0.4,
+      "ood3": 0.25
+    }
+  },
+  "bench1_mealy": {
+    "Baseline Looped-TF (NoPE)": {
+      "time_s": 16.0,
+      "clean16": 18.36,
+      "r64": 18.75,
+      "r500": 18.36,
+      "drift500": "3.33e+01",
+      "freeze_d0": 18.75,
+      "freeze_d1": 18.75,
+      "freeze_d2": 19.92,
+      "freeze_d4": 21.09,
+      "aged_a4": 15.45,
+      "aged_a20": 15.0,
+      "aged_a100": 15.0,
+      "len48": 13.28
+    },
+    "KLH-EA (Full)": {
+      "time_s": 40.3,
+      "clean16": 52.73,
+      "r64": 48.44,
+      "r500": 48.83,
+      "drift500": "8.96e-02",
+      "freeze_d0": 51.17,
+      "freeze_d1": 51.95,
+      "freeze_d2": 52.34,
+      "freeze_d4": 52.73,
+      "aged_a4": 51.36,
+      "aged_a20": 49.09,
+      "aged_a100": 48.18,
+      "len48": 12.5
+    },
+    "KLH-EA (no McWeeny)": {
+      "time_s": 36.8,
+      "clean16": 45.31,
+      "r64": 47.27,
+      "r500": 47.27,
+      "drift500": "2.14e-03",
+      "freeze_d0": 45.7,
+      "freeze_d1": 45.31,
+      "freeze_d2": 45.31,
+      "freeze_d4": 45.31,
+      "aged_a4": 49.55,
+      "aged_a20": 49.55,
+      "aged_a100": 49.55,
+      "len48": 14.06
+    },
+    "KLH-EA (no Max-Min)": {
+      "time_s": 36.5,
+      "clean16": 20.31,
+      "r64": 19.92,
+      "r500": 19.92,
+      "drift500": "2.28e-03",
+      "freeze_d0": 16.8,
+      "freeze_d1": 19.14,
+      "freeze_d2": 21.09,
+      "freeze_d4": 21.48,
+      "aged_a4": 15.45,
+      "aged_a20": 15.45,
+      "aged_a100": 15.45,
+      "len48": 17.19
+    },
+    "KLH-EA (Sigmoid no Resolv)": {
+      "time_s": 44.7,
+      "clean16": 23.05,
+      "r64": 23.05,
+      "r500": 23.05,
+      "drift500": "1.66e-07",
+      "freeze_d0": 23.05,
+      "freeze_d1": 23.05,
+      "freeze_d2": 23.05,
+      "freeze_d4": 23.05,
+      "aged_a4": 17.73,
+      "aged_a20": 17.73,
+      "aged_a100": 17.73,
+      "len48": 16.41
+    }
+  },
+  "bench2_maze": {
+    "Baseline Recall-CNN (dt_net)": {
+      "time_s": 23.0,
+      "cell18": 88.43,
+      "grid18": 0.78,
+      "cell200": 42.2,
+      "grid200": 0.0,
+      "frz0_cell": 90.86,
+      "frz0_grid": 4.69
+    },
+    "KLH-EA (Full)": {
+      "time_s": 37.9,
+      "cell18": 78.68,
+      "grid18": 1.56,
+      "cell200": 64.99,
+      "grid200": 4.69,
+      "frz0_cell": 65.72,
+      "frz0_grid": 2.34
+    },
+    "KLH-EA (no McWeeny)": {
+      "time_s": 35.7,
+      "cell18": 67.84,
+      "grid18": 1.56,
+      "cell200": 67.84,
+      "grid200": 1.56,
+      "frz0_cell": 65.67,
+      "frz0_grid": 1.56
+    },
+    "KLH-EA (Train Acyclic->Test Cyclic OOD)": {
+      "time_s": 37.6,
+      "cell18": 76.49,
+      "grid18": 3.91,
+      "cell200": 72.12,
+      "grid200": 3.91,
+      "frz0_cell": 95.52,
+      "frz0_grid": 25.78
+    }
+  },
+  "bench3_r_gt_n": {
+    "acc4": 73.24,
+    "acc16": 74.02,
+    "acc200": 74.02,
+    "d4_16": 0.0429,
+    "d16_200": "3.33e-07"
+  },
+  "bench5_profiling": {
+    "32": {
+      "klh_ms": 8.32,
+      "klh_mb": 71.7,
+      "tf_ms": 3.03,
+      "tf_mb": 68.5
+    },
+    "64": {
+      "klh_ms": 8.23,
+      "klh_mb": 103.5,
+      "tf_ms": 2.42,
+      "tf_mb": 72.5
+    },
+    "128": {
+      "klh_ms": 8.57,
+      "klh_mb": 338.1,
+      "tf_ms": 3.11,
+      "tf_mb": 82.0
+    },
+    "256": {
+      "klh_ms": 28.28,
+      "klh_mb": 2163.4,
+      "tf_ms": 3.33,
+      "tf_mb": 115.1
+    }
+  },
+  "total_time_s": 354.8
+}

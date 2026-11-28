@@ -1,0 +1,502 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "pytorch": "2.14.1+cu132",
+  "total_wall_s": 1754.1,
+  "test_3_1_s3_fair_baseline": {
+    "Baseline_L2_AllPrefix": {
+      "params": 397958,
+      "train_s": 83.1,
+      "infer_ms": 7.1,
+      "peak_vram_train_mb": 1116.6,
+      "peak_vram_eval_mb": 192.6,
+      "clean_ep": 99.61,
+      "clean_traj": 65.62,
+      "cache_ep": 99.61,
+      "cache_traj": 23.83,
+      "r32_ep": 90.23,
+      "r64_ep": 53.91,
+      "r64_traj": 27.73,
+      "r500_ep": 19.53,
+      "r500_traj": 0.78,
+      "freeze_ep": {
+        "0": 23.83,
+        "1": 37.11,
+        "2": 81.25,
+        "4": 97.27
+      },
+      "freeze_traj": {
+        "0": 0.0,
+        "1": 1.17,
+        "2": 32.81,
+        "4": 73.83
+      },
+      "aged_ep": {
+        "0": 19.23,
+        "4": 21.15,
+        "20": 18.75,
+        "100": 16.35
+      },
+      "aged_front_suf": {
+        "0": 10.1,
+        "4": 10.1,
+        "20": 9.13,
+        "100": 6.73
+      },
+      "aged_exit_suf": {
+        "0": 12.98,
+        "4": 18.27,
+        "20": 17.31,
+        "100": 13.46
+      },
+      "n_elig_swap": 208,
+      "len32": 53.12,
+      "len48": 18.36,
+      "drift500": "3.36e+01"
+    },
+    "Baseline_L2_FinalOnly": {
+      "params": 397958,
+      "train_s": 55.0,
+      "infer_ms": 10.75,
+      "peak_vram_train_mb": 1127.7,
+      "peak_vram_eval_mb": 192.9,
+      "clean_ep": 32.42,
+      "clean_traj": 0.0,
+      "cache_ep": 32.42,
+      "cache_traj": 0.0,
+      "r32_ep": 23.83,
+      "r64_ep": 16.41,
+      "r64_traj": 0.0,
+      "r500_ep": 10.16,
+      "r500_traj": 0.0,
+      "freeze_ep": {
+        "0": 13.28,
+        "1": 17.97,
+        "2": 20.31,
+        "4": 24.61
+      },
+      "freeze_traj": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "4": 0.0
+      },
+      "aged_ep": {
+        "0": 17.31,
+        "4": 15.87,
+        "20": 15.87,
+        "100": 16.35
+      },
+      "aged_front_suf": {
+        "0": 0.0,
+        "4": 0.0,
+        "20": 0.0,
+        "100": 0.0
+      },
+      "aged_exit_suf": {
+        "0": 0.0,
+        "4": 0.0,
+        "20": 0.0,
+        "100": 0.0
+      },
+      "n_elig_swap": 208,
+      "len32": 19.14,
+      "len48": 17.97,
+      "drift500": "2.45e+01"
+    },
+    "KLH_EA_Full_KopsOFF": {
+      "params": 83686,
+      "train_s": 61.7,
+      "infer_ms": 16.17,
+      "peak_vram_train_mb": 457.3,
+      "peak_vram_eval_mb": 250.0,
+      "clean_ep": 100.0,
+      "clean_traj": 100.0,
+      "cache_ep": 100.0,
+      "cache_traj": 100.0,
+      "r32_ep": 100.0,
+      "r64_ep": 100.0,
+      "r64_traj": 100.0,
+      "r500_ep": 100.0,
+      "r500_traj": 100.0,
+      "freeze_ep": {
+        "0": 100.0,
+        "1": 100.0,
+        "2": 100.0,
+        "4": 100.0
+      },
+      "freeze_traj": {
+        "0": 100.0,
+        "1": 100.0,
+        "2": 100.0,
+        "4": 100.0
+      },
+      "aged_ep": {
+        "0": 87.02,
+        "4": 87.02,
+        "20": 87.02,
+        "100": 87.02
+      },
+      "aged_front_suf": {
+        "0": 77.4,
+        "4": 77.4,
+        "20": 77.4,
+        "100": 77.4
+      },
+      "aged_exit_suf": {
+        "0": 0.0,
+        "4": 0.0,
+        "20": 0.0,
+        "100": 0.0
+      },
+      "n_elig_swap": 208,
+      "len32": 35.55,
+      "len48": 14.06,
+      "drift500": "0.00e+00"
+    },
+    "KLH_EA_Sharp3_KopsOFF": {
+      "params": 83686,
+      "train_s": 61.3,
+      "infer_ms": 14.46,
+      "peak_vram_train_mb": 462.8,
+      "peak_vram_eval_mb": 250.0,
+      "clean_ep": 100.0,
+      "clean_traj": 100.0,
+      "cache_ep": 100.0,
+      "cache_traj": 100.0,
+      "r32_ep": 100.0,
+      "r64_ep": 100.0,
+      "r64_traj": 100.0,
+      "r500_ep": 100.0,
+      "r500_traj": 100.0,
+      "freeze_ep": {
+        "0": 100.0,
+        "1": 100.0,
+        "2": 100.0,
+        "4": 100.0
+      },
+      "freeze_traj": {
+        "0": 100.0,
+        "1": 100.0,
+        "2": 100.0,
+        "4": 100.0
+      },
+      "aged_ep": {
+        "0": 100.0,
+        "4": 100.0,
+        "20": 100.0,
+        "100": 100.0
+      },
+      "aged_front_suf": {
+        "0": 100.0,
+        "4": 100.0,
+        "20": 100.0,
+        "100": 100.0
+      },
+      "aged_exit_suf": {
+        "0": 0.0,
+        "4": 0.0,
+        "20": 0.0,
+        "100": 0.0
+      },
+      "n_elig_swap": 208,
+      "len32": 71.88,
+      "len48": 60.55,
+      "drift500": "0.00e+00"
+    },
+    "KLH_EA_Full_KopsON": {
+      "params": 116710,
+      "train_s": 65.4,
+      "infer_ms": 21.59,
+      "peak_vram_train_mb": 566.0,
+      "peak_vram_eval_mb": 262.5,
+      "clean_ep": 100.0,
+      "clean_traj": 100.0,
+      "cache_ep": 100.0,
+      "cache_traj": 9.38,
+      "r32_ep": 95.7,
+      "r64_ep": 93.36,
+      "r64_traj": 92.19,
+      "r500_ep": 94.14,
+      "r500_traj": 92.97,
+      "freeze_ep": {
+        "0": 100.0,
+        "1": 100.0,
+        "2": 100.0,
+        "4": 100.0
+      },
+      "freeze_traj": {
+        "0": 9.38,
+        "1": 67.97,
+        "2": 100.0,
+        "4": 100.0
+      },
+      "aged_ep": {
+        "0": 90.38,
+        "4": 88.94,
+        "20": 87.98,
+        "100": 87.98
+      },
+      "aged_front_suf": {
+        "0": 82.69,
+        "4": 85.1,
+        "20": 85.1,
+        "100": 85.1
+      },
+      "aged_exit_suf": {
+        "0": 0.0,
+        "4": 0.0,
+        "20": 0.0,
+        "100": 0.0
+      },
+      "n_elig_swap": 208,
+      "len32": 18.75,
+      "len48": 15.23,
+      "drift500": "1.57e-01"
+    },
+    "KLH_EA_NoMcWeeny": {
+      "params": 83686,
+      "train_s": 47.7,
+      "infer_ms": 12.52,
+      "peak_vram_train_mb": 436.1,
+      "peak_vram_eval_mb": 250.0,
+      "clean_ep": 90.23,
+      "clean_traj": 81.25,
+      "cache_ep": 90.23,
+      "cache_traj": 81.25,
+      "r32_ep": 90.23,
+      "r64_ep": 90.23,
+      "r64_traj": 81.25,
+      "r500_ep": 90.23,
+      "r500_traj": 81.25,
+      "freeze_ep": {
+        "0": 90.23,
+        "1": 90.23,
+        "2": 90.23,
+        "4": 90.23
+      },
+      "freeze_traj": {
+        "0": 81.25,
+        "1": 81.25,
+        "2": 81.25,
+        "4": 81.25
+      },
+      "aged_ep": {
+        "0": 90.87,
+        "4": 90.87,
+        "20": 90.87,
+        "100": 90.87
+      },
+      "aged_front_suf": {
+        "0": 78.37,
+        "4": 78.37,
+        "20": 78.37,
+        "100": 78.37
+      },
+      "aged_exit_suf": {
+        "0": 0.0,
+        "4": 0.0,
+        "20": 0.0,
+        "100": 0.0
+      },
+      "n_elig_swap": 208,
+      "len32": 15.62,
+      "len48": 19.14,
+      "drift500": "0.00e+00"
+    }
+  },
+  "test_3_2_incontext_mealy_zhou": {
+    "IC_Baseline_L2_AllPrefix": {
+      "params": 405908,
+      "train_s": 203.8,
+      "infer_ms": 15.36,
+      "peak_vram_train_mb": 2142.0,
+      "peak_vram_eval_mb": 258.7,
+      "clean_ep": 41.8,
+      "clean_traj": 2.34,
+      "cache_ep": 41.8,
+      "cache_traj": 1.56,
+      "r64_ep": 41.02,
+      "r64_traj": 2.34,
+      "r128_ep": 42.58,
+      "r128_traj": 2.34,
+      "freeze_ep": {
+        "0": 42.58,
+        "1": 42.19,
+        "2": 41.8,
+        "4": 41.8
+      },
+      "freeze_traj": {
+        "0": 1.56,
+        "1": 1.95,
+        "2": 1.95,
+        "4": 2.34
+      },
+      "aged_ep": {
+        "0": 37.39,
+        "4": 37.39,
+        "20": 37.39
+      },
+      "aged_front_suf": {
+        "0": 3.04,
+        "4": 3.04,
+        "20": 3.04
+      },
+      "aged_exit_suf": {
+        "0": 3.48,
+        "4": 3.48,
+        "20": 3.48
+      },
+      "n_elig_swap": 230,
+      "drift128": "2.96e+00"
+    },
+    "IC_KLH_EA_Full": {
+      "params": 215860,
+      "train_s": 589.7,
+      "infer_ms": 109.64,
+      "peak_vram_train_mb": 5178.2,
+      "peak_vram_eval_mb": 332.8,
+      "clean_ep": 34.38,
+      "clean_traj": 1.17,
+      "cache_ep": 34.38,
+      "cache_traj": 1.17,
+      "r64_ep": 34.38,
+      "r64_traj": 1.17,
+      "r128_ep": 34.38,
+      "r128_traj": 1.17,
+      "freeze_ep": {
+        "0": 34.38,
+        "1": 34.38,
+        "2": 34.38,
+        "4": 34.38
+      },
+      "freeze_traj": {
+        "0": 1.17,
+        "1": 1.17,
+        "2": 1.17,
+        "4": 1.17
+      },
+      "aged_ep": {
+        "0": 38.7,
+        "4": 38.7,
+        "20": 38.7
+      },
+      "aged_front_suf": {
+        "0": 1.3,
+        "4": 1.3,
+        "20": 1.3
+      },
+      "aged_exit_suf": {
+        "0": 1.74,
+        "4": 1.74,
+        "20": 1.74
+      },
+      "n_elig_swap": 230,
+      "drift128": "1.53e-06"
+    },
+    "IC_KLH_EA_NoMcWeeny": {
+      "params": 215860,
+      "train_s": 576.4,
+      "infer_ms": 97.48,
+      "peak_vram_train_mb": 5081.8,
+      "peak_vram_eval_mb": 336.0,
+      "clean_ep": 31.25,
+      "clean_traj": 1.56,
+      "cache_ep": 31.25,
+      "cache_traj": 1.56,
+      "r64_ep": 31.25,
+      "r64_traj": 1.56,
+      "r128_ep": 31.25,
+      "r128_traj": 1.56,
+      "freeze_ep": {
+        "0": 31.25,
+        "1": 31.25,
+        "2": 31.25,
+        "4": 31.25
+      },
+      "freeze_traj": {
+        "0": 1.56,
+        "1": 1.56,
+        "2": 1.56,
+        "4": 1.56
+      },
+      "aged_ep": {
+        "0": 33.48,
+        "4": 33.48,
+        "20": 33.48
+      },
+      "aged_front_suf": {
+        "0": 1.3,
+        "4": 1.3,
+        "20": 1.3
+      },
+      "aged_exit_suf": {
+        "0": 1.3,
+        "4": 1.3,
+        "20": 1.3
+      },
+      "n_elig_swap": 230,
+      "drift128": "1.28e-03"
+    }
+  },
+  "test_3_3_strict_audit": {
+    "mask_no_future_leakage": true,
+    "klh_no_self_attention_bypass": true,
+    "freeze_fn_signature": [
+      "r",
+      "T",
+      "device"
+    ],
+    "freeze_fn_label_free": true,
+    "all_models_zero_pos_or_loop_emb": true,
+    "all_models_freeze_bit_exact_err_zero": true,
+    "all_models_swap_zero_receiver_reset": true,
+    "per_model_audit": {
+      "Baseline_L2_AllPrefix": {
+        "no_pos_or_loop_emb": true,
+        "freeze_bit_exact_max_err": 0.0,
+        "swap_zero_reset_max_err": 0.0
+      },
+      "Baseline_L2_FinalOnly": {
+        "no_pos_or_loop_emb": true,
+        "freeze_bit_exact_max_err": 0.0,
+        "swap_zero_reset_max_err": 0.0
+      },
+      "KLH_EA_Full_KopsOFF": {
+        "no_pos_or_loop_emb": true,
+        "freeze_bit_exact_max_err": 0.0,
+        "swap_zero_reset_max_err": 0.0
+      },
+      "KLH_EA_Sharp3_KopsOFF": {
+        "no_pos_or_loop_emb": true,
+        "freeze_bit_exact_max_err": 0.0,
+        "swap_zero_reset_max_err": 0.0
+      },
+      "KLH_EA_Full_KopsON": {
+        "no_pos_or_loop_emb": true,
+        "freeze_bit_exact_max_err": 0.0,
+        "swap_zero_reset_max_err": 0.0
+      },
+      "KLH_EA_NoMcWeeny": {
+        "no_pos_or_loop_emb": true,
+        "freeze_bit_exact_max_err": 0.0,
+        "swap_zero_reset_max_err": 0.0
+      },
+      "IC_Baseline_L2_AllPrefix": {
+        "no_pos_or_loop_emb": true,
+        "freeze_bit_exact_max_err": 0.0,
+        "swap_zero_reset_max_err": 0.0
+      },
+      "IC_KLH_EA_Full": {
+        "no_pos_or_loop_emb": true,
+        "freeze_bit_exact_max_err": 0.0,
+        "swap_zero_reset_max_err": 0.0
+      },
+      "IC_KLH_EA_NoMcWeeny": {
+        "no_pos_or_loop_emb": true,
+        "freeze_bit_exact_max_err": 0.0,
+        "swap_zero_reset_max_err": 0.0
+      }
+    },
+    "maze_freeze_note": "On 2D Mazes (Rounds 1 & Boundaries EXP 3), Freeze@arrival follows Zhou et al. Sec. 5 (freezing each pixel at the last iteration its clean prediction changes), which uses clean rollout dynamics (zero ground-truth labels) but requires knowing the clean arrival step. Mealy Freeze@k (Tests 3.1 & 3.2) is strictly schedule-only f(r, T) with zero labels or readout."
+  }
+}
